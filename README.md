@@ -10,7 +10,9 @@ M.Tech candidate in Computer Science and Engineering (AI/ML) at Manipal Universi
 
 ## 🚀 Featured Project: Size Cam 🔬
 Size Cam is a Streamlit web app with two modules:
-- **Brain tumor detection:** YOLOv8m detection of brain tumors in MRI scans (glioma, meningioma, pituitary), trained on 3,064 annotated MRI images in Google Colab, with validation mAP50 0.66.
+- **Brain tumor detection:** YOLOv8m detection of brain tumors in MRI scans (glioma, meningioma, pituitary), trained on 3,064 annotated MRI images in Google Colab, with validation mAP50 0.93.
+- **Repository:**https://github.com/itzamit79140-blip/size-cam
+
 - **Object height measurement:** YOLOv8m-seg reference-based object height measurement.
 - **Review paper:** A review paper on the methods and limitations.
 
